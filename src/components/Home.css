@@ -1,0 +1,165 @@
+.student-panel {
+    display: flex;
+    flex-direction: column;
+    margin-top: 0;
+    background-color: #40409e;
+    color: white;
+    gap: 40px;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  
+  .logo {
+    width: 100px;
+    margin-bottom: 20px;
+  }
+  
+  .content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+  }
+  
+  h1 {
+    font-size: 2rem;
+  }
+  
+  .consult-button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: white;
+    background-color: #06b5b4;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .consult-button:hover {
+    background-color: #008cba;
+  }
+  
+  .line {
+    width: 80%;
+    height: 4px;
+    background-color: white;
+    margin: 20px auto;
+  }
+  
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Four cards per row */
+    gap: 70px; /* Reduced space between cards and rows */
+    padding: 20px;
+    margin-left: 5rem;
+    margin-right: 10rem;
+  }
+  
+  .card {
+    background-color: #ffffff;
+    color: black;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    transition: transform 0.3s ease;
+    width: 16rem; /* Thinner card width */
+    height: 320px; /* Consistent height */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Ensures "Consulter" stays at the bottom */
+    margin: 0 auto; /* Center-align cards */
+  }
+  
+  .card:hover {
+    transform: scale(1.05); /* Add hover effect */
+  }
+  .card-img-top {
+    width: 100%;
+    height: 150px; /* Adjusted height for a sleeker look */
+    object-fit: contain; /* Change from cover to contain */
+}
+  
+  .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Pushes the button to the bottom */
+    flex-grow: 1;
+    padding: 15px;
+  }
+  
+  .card-title {
+    font-size: 1rem;
+    margin-bottom: 10px;
+  }
+  
+  .card-text {
+    font-size: 0.85rem;
+    color: #555;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Pushes the button down */
+  }
+  
+  .btn-primary {
+    padding: 8px 12px;
+    font-size: 0.9rem;
+    color: white;
+    background-color: #06b5b4;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .btn-primary:hover {
+    background-color: #008cba;
+  }
+  
+  .filter-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  
+  .form-select,
+  .form-control {
+    padding: 8px 10px; /* Smaller inputs */
+    font-size: 0.9rem; /* Reduced font size */
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+    width: 300px; /* Adjusted width */
+  }
+  
+  .form-select {
+    cursor: pointer;
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 1024px) {
+    .card-grid {
+      grid-template-columns: repeat(3, 1fr); /* Three cards per row on medium screens */
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .card-grid {
+      grid-template-columns: repeat(2, 1fr); /* Two cards per row on small screens */
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .card-grid {
+      grid-template-columns: 1fr; /* One card per row on extra-small screens */
+    }
+  
+    .form-select,
+    .form-control {
+      width: 100%; /* Full width inputs for small screens */
+    }
+  }
+  

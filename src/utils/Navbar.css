@@ -1,0 +1,316 @@
+/* .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #d3d3d3;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 20px;
+  }
+  
+  .navbar-left h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: black;
+    font-weight: bold;
+  }
+  
+  .navbar-right {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-item {
+    font-size: 1rem;
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    margin-right: 20px;
+    width: 75px;
+    font-weight: 600;
+  }
+  
+  .navbar-item:hover {
+    text-decoration: underline;
+  }
+  
+  .dropdown {
+    position: relative;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    margin-top: 0px;
+    padding: 10px;
+    z-index: 1000;
+    border-radius: 5px;
+    width: 150px;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  .dropdown-item {
+    position: relative;
+  }
+  
+  .dropdown-item span {
+    display: block;
+    padding: 5px;
+    cursor: pointer;
+  }
+  
+  .sub-dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    top: 0;
+    left: 130px;
+    padding: 10px;
+    z-index: 1000;
+  }
+  
+  .dropdown-item:hover .sub-dropdown-content {
+    display: block;
+  }
+  
+  .dropdown-content a,
+  .sub-dropdown-content a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 5px;
+    padding: 5px;
+  }
+  
+  .dropdown-content a:hover,
+  .sub-dropdown-content a:hover {
+    background-color: #f1f1f1;
+  }
+  
+  .profile-menu {
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+  
+  .profile-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: black;
+    margin-right: 5px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+  }
+  
+  .profile-triangle {
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid black;
+    cursor: pointer;
+  }
+  
+  .profile-menu:hover .profile-dropdown-content {
+    display: block;
+  }
+  
+  .profile-dropdown-content {
+    display: none;
+    position: absolute;
+    top: 30px;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    z-index: 1000;
+    padding: 10px;
+    width: 150px;
+  }
+  
+  .profile-dropdown-content a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    padding: 5px;
+    margin-bottom: 5px;
+  }
+  
+  .profile-dropdown-content a:hover {
+    background-color: #f1f1f1;
+  } */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #d3d3d3;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin: 20px;
+  }
+  
+  .navbar-left h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: black;
+    font-weight: bold;
+  }
+  
+  .navbar-right {
+    display: flex;
+    align-items: center;
+  }
+  
+  .navbar-item {
+    font-size: 1rem;
+    text-decoration: none;
+    color: black;
+    cursor: pointer;
+    margin-right: 20px;
+    width: 75px;
+    font-weight: 600;
+  }
+  
+  .navbar-item:hover {
+    text-decoration: underline;
+  }
+  
+  .dropdown {
+    position: relative;
+  }
+  
+  .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    margin-top: 0px;
+    padding: 10px;
+    z-index: 1000;
+    border-radius: 5px;
+    width: 150px;
+  }
+  
+  .dropdown:hover .dropdown-content {
+    display: block;
+  }
+  
+  .dropdown-item {
+    position: relative;
+  }
+  
+  .dropdown-item span {
+    display: block;
+    padding: 5px;
+    cursor: pointer;
+  }
+  
+  .sub-dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    top: 0;
+    left: 130px;
+    padding: 10px;
+    z-index: 1000;
+  }
+  
+  .dropdown-item:hover .sub-dropdown-content {
+    display: block;
+  }
+  
+  .sub-dropdown-content {
+    transform-origin: left top;
+  }
+  
+  .dropdown-content a,
+  .sub-dropdown-content a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 5px;
+    padding: 5px;
+  }
+  
+  .dropdown-content a:hover,
+  .sub-dropdown-content a:hover {
+    background-color: #f1f1f1;
+  }
+  
+  /* Ensure sub-dropdown does not exceed page width */
+  .sub-dropdown-content {
+    left: auto;
+    right: 100%; /* Position it to the left of the parent */
+  }
+  
+  .profile-menu {
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+  
+  .profile-circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: black;
+    margin-right: 5px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+  }
+  
+  .profile-triangle {
+    width: 0;
+    height: 0;
+    border-left: 6px solid transparent;
+    border-right: 6px solid transparent;
+    border-top: 6px solid black;
+    cursor: pointer;
+  }
+  
+  .profile-menu:hover .profile-dropdown-content {
+    display: block;
+  }
+  
+  .profile-dropdown-content {
+    display: none;
+    position: absolute;
+    top: 30px;
+    right: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    z-index: 1000;
+    padding: 10px;
+    width: 150px;
+  }
+  
+  .profile-dropdown-content a {
+    color: black;
+    text-decoration: none;
+    display: block;
+    padding: 5px;
+    margin-bottom: 5px;
+  }
+  
+  .profile-dropdown-content a:hover {
+    background-color: #f1f1f1;
+  }

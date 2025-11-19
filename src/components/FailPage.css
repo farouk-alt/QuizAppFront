@@ -1,0 +1,48 @@
+/* Container for the fail page */
+.fail-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #40409e; /* Red background to indicate failure */
+    color: white;
+    font-family: 'Arial', sans-serif;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+  
+  /* Styling for the fail message box */
+  .fail-message {
+    text-align: center;
+    background: white;
+    color: #333;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    max-width: 600px;
+    width: 100%;
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .fail-message:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Header for the fail message */
+  .fail-message h1 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #f44336; /* Red color for the failure message */
+    font-weight: bold;
+  }
+  
+  /* Paragraph for displaying score */
+  .fail-message p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+    font-weight: 500;
+    color: #444;
+  }
+  

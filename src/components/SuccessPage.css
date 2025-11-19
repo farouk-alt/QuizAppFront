@@ -1,0 +1,73 @@
+.success-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* background: linear-gradient(135deg, #4a90e2, #064dff); */
+    background-color: #40409e;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Clean font */
+  }
+  
+  .success-message {
+    text-align: center;
+    background: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    width: 80%;
+    max-width: 500px;
+    transform: scale(1);
+    opacity: 0;
+    animation: fadeIn 0.8s ease-out forwards; /* Animation for fade-in effect */
+  }
+  
+  .success-message h1 {
+    font-size: 2.5rem;
+    color: #4a90e2;
+    font-weight: bold;
+  }
+  
+  .success-message p {
+    font-size: 1.1rem;
+    color: #555;
+    margin: 10px 0;
+  }
+  
+  .success-message p:first-of-type {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #50e3c2;
+  }
+  
+  .success-message button {
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+  }
+  
+  .success-message button:hover {
+    background-color: #357ab7;
+    transform: translateY(-3px); /* Slightly raise button on hover */
+  }
+  
+  .success-message button:focus {
+    outline: none;
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  

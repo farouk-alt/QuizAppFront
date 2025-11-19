@@ -1,0 +1,80 @@
+.course-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #40409e; /* Same background color as StudentPanel */
+    color: white;
+    padding: 20px;
+    min-height: 100vh; /* Ensure it covers the full height */
+  }
+  
+  .content {
+    width: 100%;
+    margin: 20px auto;
+    text-align: center;
+  }
+  
+  .pdf-container {
+    margin: 20px 0;
+    border: 1px solid #ccc; /* Optional: for better visibility */
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex; /* Center iframe */
+    justify-content: center; /* Center iframe */
+    width: 45%; /* Adjust width as needed */
+  }
+  
+  .pdf-container iframe {
+    max-width: 90%; /* Ensure iframe does not overflow */
+    height: 600px; /* Fixed height */
+  }
+  
+  .button-container {
+    display: flex;
+    justify-content: center; /* Center buttons */
+    gap: 450px; /* Space between buttons */
+    margin-top: 20px;
+  }
+  
+  .btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: white;
+    background-color: #06b5b4;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin: 0 10px; /* Add spacing between buttons */
+  }
+  
+  .btn:hover {
+    background-color: #008cba;
+  }
+  
+  .notification-box {
+    background-color: #f8d7da; /* Light red background */
+    color: #721c24; /* Dark red text */
+    border: 1px solid #f5c6cb; /* Border color */
+    padding: 20px;
+    border-radius: 5px;
+    margin: 20px auto; /* Center the box */
+    width: 80%; /* Adjust width as needed */
+    text-align: center; /* Center text */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+  }
+  
+  .back-button {
+    margin-top: 20px; /* Space above the button */
+    padding: 10px 20px; /* Button padding */
+    font-size: 1rem; /* Font size */
+    color: white; /* Text color */
+    background-color: #06b5b4; /* Button background color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    cursor: pointer; /* Pointer cursor on hover */
+    transition: background-color 0.3s; /* Smooth transition */
+  }
+  
+  .back-button:hover {
+    background-color: #008cba; /* Darker shade on hover */
+  }
